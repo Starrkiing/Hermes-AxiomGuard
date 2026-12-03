@@ -1,0 +1,6 @@
+# Gitleaks configuration for Hermes-AxiomGuard.
+# Extends the default rule set. Do not add allowlists that hide real secrets.
+title = "Hermes-AxiomGuard"
+
+[extend]
+useDefault = true
